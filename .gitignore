@@ -1,0 +1,23 @@
+# Environnements
+.venv/
+venv/
+.env/
+
+# Python
+__pycache__/
+*.py[cod]
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Données (ne pas versionner les CSV du challenge)
+data/
+*.csv
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
